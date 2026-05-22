@@ -1,14 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BlockJump</title>
-    <link rel="stylesheet" href="assets/icon.png" type="image/png">
+    <link rel="icon" href="assets/icon.png" type="image/png">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <!-- Audio -->
     <audio id="musica" src="sounds/sound-1-bard.mp3" loop></audio>
+
+    <!-- Menu e Background -->
     <div class="menu">
         <img src="assets/titulo.png" alt="Logo do jogo" class="logo">
         <div class="options">
@@ -19,8 +24,10 @@
         </div>
     </div>
 
+    <!-- Apenas UM overlay para o jogo todo -->
     <div class="overlay" id="overlay"></div>
 
+    <!-- Popup de Opções -->
     <div class="popup" id="popup-opcoes">
         <h2>Opções</h2>
 
@@ -34,12 +41,13 @@
             <button id="btn-mute">🔊 Mutado: Não</button>
         </div>
 
-        <button id="btn-fechar" id="btn-fechar-opcoes">Fechar</button>
+        <button class="btn-fechar" id="btn-fechar-opcoes">Fechar</button>
     </div>
 
+    <!-- Popup de Informações -->
     <div class="popup" id="popup-info">
         <h2>Informações</h2>
-        <button class="btn-fechar" id="btn-imagem-info">Fechar</button>
+        <button class="btn-fechar" id="btn-fechar-info">Fechar</button>
     </div>
 
     <script src="scripts/sound.js"></script>
