@@ -1,4 +1,3 @@
-
 // --- LÓGICA DO MENU DE SOM ---
 const musica = document.getElementById('musica');
 const btnMute = document.getElementById('btn-mute');

@@ -1,3 +1,8 @@
+:root {
+    --angle: 45deg;
+    --gradient: #000000, #0A0A2A, #1A1A3A, #2A2A4A, #3A3A5A;
+}
+
 body {
     height: 100dvh;
     margin: 0;
@@ -41,7 +46,7 @@ body::before {
     width: 100%;
 }
 
-.options button {   
+.options button {
     border: none;
     width: clamp(250px, 80%, 300px);
     height: clamp(70px, 8vh, 70px);
